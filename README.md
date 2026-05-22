@@ -1,3 +1,4 @@
+**Live app:** https://trade-policy-and-tariffs.streamlit.app/
 # Trade Policy & Tariffs: Econometric Analysis
 
 Interactive Streamlit app that fetches World Bank data and estimates the effect of tariff rates on trade openness using OLS with country and year fixed effects.
