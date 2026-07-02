@@ -7,7 +7,7 @@ Interactive web app that fetches real cross-country data from the World Bank API
 and estimates the effect of tariff rates on trade openness using OLS regression
 with country and year fixed effects.
 
-Inspired by Handley & Limão (2017).
+Inspired by "Policy Uncertainty, Trade, and Welfare: Theory and Evidence for China and the United States" by Handley & Limão (2017). 
 """
 
 import requests
